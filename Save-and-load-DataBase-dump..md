@@ -1,3 +1,9 @@
+** Create database**
+
+create database shop;
+create user u1 with encrypted password '1';
+grant all privileges on database shop to u1;
+
 **Save dump:**
 
 pg_dump -h localhost -U ma_admin -F c -f ma_dump.tar.gz ma_shop
