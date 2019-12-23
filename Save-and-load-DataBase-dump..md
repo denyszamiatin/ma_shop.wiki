@@ -1,8 +1,8 @@
 **Create database**
 
-create database shop;  
-create user u1 with encrypted password '1';  
-grant all privileges on database shop to u1;  
+create database ma_shop;  
+create user ma_admin with encrypted password 'your_password';  
+grant all privileges on database ma_shop to ma_admin;  
 
 **Save dump:**
 
