@@ -1,4 +1,4 @@
-**Create database**
+**Create database:**
 
 create database ma_shop;  
 create user ma_admin with encrypted password 'your_password';  
