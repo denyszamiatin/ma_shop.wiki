@@ -2,10 +2,10 @@
 
 flask db init 
 
-**Migate:**
+**Migrate:**
 
 flask db migrate
 
-**Upgrate:**
+**Upgrade:**
 
 flask db upgrade
